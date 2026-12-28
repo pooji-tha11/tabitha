@@ -1,0 +1,21 @@
+// Everything the pet says. Edit freely: {m} becomes a number of minutes.
+globalThis.Quips = {
+  pat: ['Hehe.', 'Again!', 'That tickles.', 'I live here now.', 'Boop received.', 'You have my full attention.'],
+  neutral: ['What are we doing?', 'Nice tab.', 'I found a pixel.', 'Do you have snacks?', 'Just stretching my legs.', 'This page smells new.'],
+  top: ['Nice view up here.', 'I can see all your tabs.', 'Swinging. Do not disturb.', 'The air is better up top.'],
+  curtain: ['I pulled the rope. I am not sorry.', 'Please collect your belongings and your attention span.', 'The feed will survive without you.', 'There is no post-credits scene.'],
+  lastWords: ['I am using my last bit of energy. Quit.', 'Tell my snacks I loved them. Close this.', 'You scrolled me to death. Happy?'],
+  study: ['Shh. We are studying.', 'I will be quiet. Go.', 'Big brain hours. Quiet mode on.'],
+  studyPat: ['Shh! Reading.', 'This is the good chapter.', 'You are doing great. Back to it.'],
+  scroll1: ['So... this is what we are doing.', 'One more scroll, you said.', 'Is this homework?', 'I am not judging. I am a bit.', 'Your tabs miss you.'],
+  scroll2: ['Hey. Quit it.', 'My legs hurt from watching this.', 'Your thumb needs a day off.', 'Even the algorithm is bored.', 'We had plans. Remember plans?'],
+  scroll3: ['HEY. QUIT.', 'I am begging you with my whole body.', 'Close it or I start singing.', 'I can see my house from this rabbit hole.', 'Blink twice if the feed is holding you hostage.'],
+  video: ['{m} minutes! My eyes are square.', 'Knock knock. It has been {m} minutes.', '{m} minutes. Even the video needs a break.', 'Is this a video or a lifestyle? {m} minutes.'],
+  videoIgnored: ['Fine. I will nap right here.', 'Then this is my bed now.', 'I am part of the video now.'],
+  paused: ['Freedom! Go stretch.', 'Look at you. Self-control.', 'Best button in the world.'],
+  faint: ['x_x', 'Tell my snacks... I loved them.', '(needs a snack or a study break)'],
+  held: ['Whee!', 'Put me down! Actually, no.', 'I can see everything from here!'],
+  landed: ['Oof.', 'Stuck the landing.', 'Again?'],
+  fed: ['Nom nom nom.', 'You get me.', 'Chef’s kiss.'],
+  wake: ['Huh? I was not sleeping.', 'Five more minutes...'],
+};

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tabitha</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main class="shell" id="shell">
+  <section class="screen">
+    <div class="hud"><span id="name"></span><span id="level"></span></div>
+    <div id="stage"></div>
+    <button id="shuffle" title="Surprise me"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.7"/><circle cx="16" cy="8" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="8" cy="16" r="1.7"/><circle cx="16" cy="16" r="1.7"/></svg>Surprise me</button>
+    <div id="bars" hidden>
+      <div class="gauge"><span>Health</span><span class="bar"><i id="hp"></i></span></div>
+      <div class="gauge"><span>XP</span><span class="bar xp"><i id="xp"></i></span></div>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <nav id="tabs" hidden>
+    <button data-tab="snacks" aria-pressed="true"><b></b>Feed</button>
+    <button data-tab="maker" aria-pressed="false"><b></b>Look</button>
+    <button data-tab="setup" aria-pressed="false"><b></b>Setup</button>
+  </nav>
+
+  <section class="panel" id="snacks" hidden></section>
+
+  <section class="panel" id="maker" hidden>
+    <div id="parts" role="group" aria-label="Part to change"></div>
+    <div id="swatches" role="group" aria-label="Colour"></div>
+    <div id="options" role="group" aria-label="Options"></div>
+    <form id="nameForm"><input id="petName" maxlength="12" placeholder="Name" aria-label="Name" autocomplete="off" spellcheck="false"><button class="primary" id="nameGo">Adopt</button></form>
+  </section>
+
+  <section class="panel" id="setup" hidden>
+    <label class="check"><input type="checkbox" id="visible"> Show pet on pages</label>
+    <label class="check"><input type="checkbox" id="roam"> Let it walk and climb</label>
+    <label class="check pick">Home corner<select id="corner"><option value="br">Bottom right</option><option value="bl">Bottom left</option><option value="tr">Top right</option><option value="tl">Top left</option></select></label>
+    <label class="check"><input type="checkbox" id="sound"> Sound</label>
+    <label class="check pick">Curtain after scrolling<select id="curtainMins"><option value="10">10 min</option><option value="15">15 min</option><option value="20">20 min</option><option value="30">30 min</option><option value="0">Never</option></select></label>
+    <label class="check pick">Interrupt videos after<select id="videoMins"><option value="10">10 min</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="0">Never</option></select></label>
+    <div class="shells" id="shells" role="group" aria-label="Shell colour"><span>Shell</span><button data-shell="yellow" aria-label="Yellow shell"></button><button data-shell="red" aria-label="Red shell"></button><button data-shell="blue" aria-label="Blue shell"></button></div>
+    <label class="field">Study sites<textarea id="good" rows="4" spellcheck="false"></textarea></label>
+    <label class="field">Distracting sites<textarea id="bad" rows="4" spellcheck="false"></textarea></label>
+    <p class="hint">One site per line, such as <code>youtube.com/shorts</code>.</p>
+    <button class="primary wide" id="saveSites">Save sites</button>
+    <button class="link" id="release">Release this pet</button>
+  </section>
+</main>
+<script src="chars.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
